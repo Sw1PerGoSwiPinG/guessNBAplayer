@@ -2,7 +2,7 @@
 
 一个基于 Next.js 的 NBA 猜球员网页应用，玩法类似 Blast 的猜选手小游戏。
 
-体验地址（需要🪜）：guess-nba-player-sw1per.vercel.app
+体验地址（需要🪜）：https://guess-nba-player-sw1per.vercel.app
 
 ## 功能概览
 
